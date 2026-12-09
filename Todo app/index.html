@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>To-do App | Pravin Kumar</title>
+  <meta name="description" content="A simple to-do app. Add, complete and delete tasks. Tasks are saved in your browser.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>My tasks</h1>
+    <p class="subtitle">Add a task, tick it when done, delete it when you no longer need it.</p>
+
+    <div class="add-row">
+      <label class="visually-hidden" for="task-input">New task</label>
+      <input id="task-input" type="text" maxlength="120" placeholder="What do you need to do?" autocomplete="off">
+      <button id="add-btn" type="button">Add task</button>
+    </div>
+    <p id="message" class="message" role="status"></p>
+
+    <ul id="task-list" class="task-list"></ul>
+    <p id="empty-state" class="empty">No tasks yet. Type one above and press Enter.</p>
+
+    <footer class="summary">
+      <p id="counter">0 tasks left</p>
+      <button id="clear-btn" type="button" class="link-button">Clear completed</button>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
